@@ -557,3 +557,7 @@ body:has(.master-dialog[open]) { overflow:hidden; }
   .master-card .master-photo.master-photo-khatidzhe img { height:auto; }
   .master-photo-khatidzhe .master-about { position:static; display:block; margin:8px 0 8px auto; }
 }
+
+.portrait-4470707 { --portrait:url('assets/team-4470707.webp'); }
+
+.portrait-3989808 { --portrait:url('assets/team-3989808.webp'); }
